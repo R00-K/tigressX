@@ -1,0 +1,21 @@
+# Generated iterative build directories
+/build/
+/test-results/
+
+# Native and Windows build products
+*.exe
+*.o
+*.obj
+*.a
+*.so
+
+# Python cache and local tooling files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor and operating-system files
+.DS_Store
+*~
+*.swp
+*.swo
